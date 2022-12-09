@@ -6,6 +6,8 @@ The two suites SecureMark-V2 focuses on are the TLSv1.3 and TLSv1.2 handshakes, 
 
 Through these capabilities, SecureMark-V2 enables all aspects of project design team, from marketing, to engineering, to validation, and software verification. These capabilities make SecureMark-V2 a highly functional analysis tool.
 
+SecureMark-V2 is the second version of our security suite that started with [SecureMark-TLS](https://github.com/eembc/securemark-tls).
+
 # Overview
 
 The benchmark consists of a core firmware that acts as the primary application once the DUT setup has completed. The application enters a UART Rx polling loop waiting for instructions from a host that tell it what suites to run, and how to configure them. The host application is a GUI that runs on Windows, Mac or Linux, and connects to the DUT two different ways: directly via a UART, or through the energy framework. The first mode of connection is called “performance mode”, and the latter is referred to as “energy mode”. Performance mode has fewer hardware components in the framework, but as the name suggests, you can only measure performance. To measure energy, additional hardware is required. The same host GUI can run both modes, only the connectivity to the DUT changes.
