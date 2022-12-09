@@ -1,4 +1,4 @@
-# Performance Mode Hardware Setup
+# Performance Mode
 
 In performance mode, the DUT connects to the host computer via a USB port two possible ways:
 
@@ -7,7 +7,7 @@ In performance mode, the DUT connects to the host computer via a USB port two po
 
 In performance mode, the DUT UART runs at 115200 baud, 8N1. How the Host GUI detects and communicates with the DUT, and the protocol, is explained later.
 
-# Energy Mode Setup
+# Energy Mode
 
 Energy mode measures the total energy used by the DUT by using an energy monitor (EMON) that supplies an input VCC from 3.3V to 1.8V. The supported energy monitor is the STMicroelectronics LPM01A. In order to supply power, the DUT must be electrically isolated from the host. This is accomplished by using an “IO Manager” which is an Arduino that passes the serial messages from/to the Host to/from the DUT through level shifters. This way, the EMON can power cycle the DUT in conjunction with the IO Manager to prevent disturbing the USB connection to the host.
 
