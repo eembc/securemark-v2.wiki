@@ -2,6 +2,7 @@
 
 This transcript is taken from a successful initialization of an energy mode configuration. Note that each Command can be issued from the User Console directly, which may help debugging initialization errors.
 
+~~~
 00000.348 framework: Package version: 3.1.2
 00000.349 framework: Mode: production
 00000.350 framework: User home directory is C:\Users\peter
@@ -83,3 +84,4 @@ This transcript is taken from a successful initialization of an energy mode conf
 00011.409 parser: m-ready-finished[emon]
 00011.409 sequencer: m-sequencer-stop
 00011.409 parser: m-ready-finished[bm]
+~~~
