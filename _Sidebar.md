@@ -3,6 +3,7 @@
   * [Porting](./Porting)
   * [Running the Suites](./Running-the-Suites)
   * [Energy Mode Setup](./Energy-Mode-Setup)
+  * [Run Rules](./Run-Rules)
   * [Scoring](./Scoring)
   * [Appendices](./Appendices)
 
