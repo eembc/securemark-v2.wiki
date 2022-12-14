@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Basic Concepts](./Basic-Concepts)
   * [Porting](./Porting)
+  * [Sandbox Mode](./Sandbox-Mode)
   * [Running the Suites](./Running-the-Suites)
   * [Energy Mode Setup](./Energy-Mode-Setup)
   * [Run Rules](./Run-Rules)
