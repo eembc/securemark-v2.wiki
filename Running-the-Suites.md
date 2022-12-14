@@ -2,11 +2,7 @@
 
 The suites are broken down into TLS handshakes, synthetic secure boots, and verification. The verification suite tests each primitive to make sure they were ported correctly.
 
-The different strengths refer to the primitives selected for the suite. The user can also switch between GCM or CCM for the AEAD, and between RSA and ECC for secure boot.
-
-The following tables show what strengths are used for the suites.
-
-In the screenshot below the result area shows the scores computed for the TLSv1.2 handshake, the TLSv1.3-Heavy handshake, and the heavy synthetic secure boot. Note that they user can select CCM or GCM for the handshake, and RSA or ECC for the synthetic secure boot. Had there been any errors with the implementation of the crypto layer, the “Validation” suite would have thrown an error and pointed to the bad primitive.
+The different strengths refer to the primitives selected for the suite. The user can also switch between GCM or CCM for the AEAD, and between RSA and ECC for secure boot. The following matrix illustrates what strengths and primitives are used for the suites:
 
 <img width="665" alt="image" src="https://user-images.githubusercontent.com/8249735/206804882-c4642d86-c675-4371-809c-27a4f56929dd.png">
 
