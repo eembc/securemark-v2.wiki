@@ -11,7 +11,7 @@ To run in Energy Mode, the following parts are required to set up the benchmark 
 | Hookup Wires | E-Z-Hook | [E-Z-Hook](https://e-z-hook.com/test-leads/pins-plugs-sockets/9110-square-0-025-inch-socket-with-heat-shrink-22-awg-pvc-test-lead-jumper/) - [DigiKey](https://www.digikey.com/en/products/detail/e-z-hook/9110-6-S/2603112) |
 | Headers (extra tall) | Samtec Inc. | [Samtec](https://www.samtec.com/products/mtsw-110-09-s-s-330) - [DigiKey](https://www.digikey.com/en/products/detail/samtec-inc/MTSW-110-09-S-S-330/8162605) |
 
-The firmware for the IO Manager Arduino is in the repository under “firmware”. This can be programmed directly to the UNO using the Arduino IDE.
+The firmware for the IO Manager Arduino is available from the EEMBC member area for licensees only. This can be programmed directly to the UNO using the Arduino IDE.
 
 # Connectivity
 
