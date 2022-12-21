@@ -1,3 +1,7 @@
+# Note
+
+The following sections of this document apply only to licensees of the full benchmark, which comes with firmware for the Arduino, and the Host GUI.
+
 # Porting the Monitor
 
 The monitor port code is in the directory “monitor/th_api”. It is recommended to port the software following this progression, starting with performance mode, then switching to energy mode once perf mode is working:
