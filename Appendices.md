@@ -85,3 +85,7 @@ This transcript is taken from a successful initialization of an energy mode conf
 00011.409 sequencer: m-sequencer-stop
 00011.409 parser: m-ready-finished[bm]
 ~~~
+
+# Appendix B: Performance Differences from SecureMark-TLS
+
+`ee_sha.c` now includes initialization and completion in the timing loop, which will result in lower performance scores when compared to SecureMark-TLS on the same hardware and library. 
